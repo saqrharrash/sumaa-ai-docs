@@ -6,6 +6,16 @@ A complete SaaS platform for online reputation management and AI-powered Google 
 
 **Live:** https://sumaa-ai.onrender.com · **Demo:** `admin@sumaa.test` / `password` · **Public sandbox:** `/sandbox`
 
+## Screenshots / لقطات الشاشة
+
+| لوحة القيادة Dashboard | صندوق التقييمات Inbox | البيئة التجريبية Sandbox |
+|---|---|---|
+| ![Dashboard](screenshots/dashboard.png) | ![Inbox](screenshots/inbox.png) | ![Sandbox](screenshots/sandbox.png) |
+
+| معزز QR Booster | التقارير Insights |
+|---|---|
+| ![Booster](screenshots/booster.png) | ![Insights](screenshots/insights.png) |
+
 ---
 ---
 
